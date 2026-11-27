@@ -10,7 +10,33 @@
 
   <main>
     <h1>For Ms Bihari Ji</h1>
-    <p id="status">Your little music space is being prepared.</p>
+
+    <section id="password-screen">
+      <p>Enter the password to continue</p>
+      <input type="password" id="password-input" placeholder="Password">
+      <button id="unlock-button">Enter</button>
+      <p id="password-error"></p>
+    </section>
+
+    <section id="music-screen" hidden>
+      <h2>Your songs</h2>
+
+      <div id="song-list"></div>
+
+      <section id="add-song-section">
+        <h2>Add a song</h2>
+
+        <input id="new-title" placeholder="Song title">
+        <input id="new-artist" placeholder="Artist">
+        <input id="new-url" placeholder="YouTube link">
+        <input id="new-start" placeholder="Start time (e.g. 1:34)">
+        <input id="new-end" placeholder="End time (e.g. 1:49)">
+
+        <button id="add-song-button">Add Song</button>
+      </section>
+
+      <div id="youtube-player"></div>
+    </section>
   </main>
 
   <script src="script.js"></script>
