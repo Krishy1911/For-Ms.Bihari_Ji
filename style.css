@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #161014;
+  color: #f5e9ed;
+  font-family: Georgia, serif;
+  padding: 35px 22px;
+}
+
+main {
+  max-width: 600px;
+  margin: 60px auto;
+}
+
+h1 {
+  text-align: center;
+  color: #e6a0ae;
+  font-size: 32px;
+  font-weight: normal;
+  margin-bottom: 45px;
+}
+
+#status {
+  text-align: center;
+  color: #bdaab1;
+  font-size: 15px;
+}
